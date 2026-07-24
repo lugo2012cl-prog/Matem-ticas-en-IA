@@ -1,1 +1,1 @@
-# Matem-ticas-en-IA
+# Matematicas-en-IA
